@@ -186,10 +186,12 @@ button {
 .btn-primary {
     background-color: var(--mocha);
     color: var(--white);
+    border: 1px solid var(--mocha);
 }
 
 .btn-primary:hover {
     background-color: var(--dark-mocha);
+    border-color: var(--dark-mocha);
     transform: translateY(-3px);
 }
 
@@ -539,12 +541,50 @@ button {
 .contact-content {
     max-width: 750px;
     margin: auto;
+    margin-bottom: 36px;
 }
 
 .contact-content > p {
     color: #806B61;
     font-size: 13px;
     margin-bottom: 35px;
+}
+
+.contact-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+}
+
+.btn-shopee {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 13px 27px;
+    border-radius: 30px;
+    background-color: var(--white);
+    border: 1px solid var(--light-brown);
+    color: var(--dark-mocha);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.7;
+    transition: 0.3s;
+}
+
+.btn-shopee:hover {
+    border-color: #EE4D2D;
+    box-shadow: 0 6px 18px rgba(238, 77, 45, 0.14);
+    transform: translateY(-3px);
+}
+
+.btn-shopee .shopee-logo {
+    width: auto;
+    height: 19px;
+    display: inline-block;
+    object-fit: contain;
 }
 
 .contact-info {
@@ -737,8 +777,12 @@ button {
     }
 
     .highlight-item {
-        font-size: 10px;
+        font-size: 12px;
     }
+
+    /* .highlight-item span {
+        font-size: 32px;
+    } */
 
     .section-padding {
         padding: 65px 7%;
